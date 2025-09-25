@@ -1,0 +1,17 @@
+<section class="container">
+  <h1>Latest Posts</h1>
+  <input class="search" type="search" placeholder="Search posts..." [(ngModel)]="searchQuery" (ngModelChange)="onSearchChange()" />
+  <div class="list">
+    @for (post of visiblePosts; track post.slug) {
+      <article class="card">
+        <h2><a [routerLink]="['/post', post.slug]">{{ post.title }}</a></h2>
+        <p class="meta">{{ post.date | date:'mediumDate' }}</p>
+        <p class="summary">{{ post.summary }}</p>
+      </article>
+    }
+  </div>
+  <div class="more">
+    <button (click)="loadMore()" [disabled]="!canLoadMore">Load More</button>
+    <span class="count">Showing {{ visiblePosts.length }} of {{ filteredPosts.length }}</span>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+<div class="container">
+  <a routerLink="/" class="brand">My Blog</a>
+  <div class="links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+    <a routerLink="/contact" routerLinkActive="active">Contact</a>
+  </div>
+  <label class="toggle">
+    <input type="checkbox" [checked]="dark" (change)="toggleTheme($event)" />
+    <span>{{ dark ? 'Dark' : 'Light' }}</span>
+  </label>
+  <button class="menu" aria-label="Menu" (click)="toggle()">☰</button>
+</div>

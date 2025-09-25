@@ -1,0 +1,5 @@
+<article class="container">
+  <h1>{{ post?.title }}</h1>
+  <p class="meta">{{ post?.date | date:'mediumDate' }}</p>
+  <div class="content" [innerHTML]="post?.content"></div>
+</article>

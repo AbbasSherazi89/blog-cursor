@@ -1,0 +1,7 @@
+.container { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+.field { display: flex; flex-direction: column; margin-bottom: 1rem; }
+label { margin-bottom: 0.25rem; color: var(--muted); }
+input, textarea { border: 1px solid var(--border); background: var(--card); color: var(--text); border-radius: 6px; padding: 0.5rem 0.75rem; }
+input.invalid, textarea.invalid { border-color: #e63946; outline: none; }
+button { padding: 0.6rem 1rem; border: 1px solid var(--border); background: var(--card); color: var(--text); border-radius: 6px; cursor: pointer; }
+
